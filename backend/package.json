@@ -1,0 +1,16 @@
+{
+  "name": "ai-content-platform-backend",
+  "version": "0.0.1",
+  "description": "Backend service for AI Content Platform",
+  "scripts": {
+    "start": "nest start",
+    "start:dev": "nest start --watch"
+  },
+  "dependencies": {
+    "@nestjs/common": "^10.0.0",
+    "@nestjs/core": "^10.0.0",
+    "@nestjs/typeorm": "^10.0.0",
+    "mysql2": "^3.0.0",
+    "typeorm": "^0.3.0"
+  }
+}
